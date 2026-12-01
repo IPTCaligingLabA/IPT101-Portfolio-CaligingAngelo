@@ -1,0 +1,7 @@
+// app.js
+import { book,student } from "./book.js";
+
+console.log("===== Book & Borrower Tracker =====");
+console.log("Book:", book.getBookInfo());
+console.log("Borrower:", student.getStudentInfo());
+console.log(`Receipt: ${student.studentName} borrowed the book "${book.title}".`);
