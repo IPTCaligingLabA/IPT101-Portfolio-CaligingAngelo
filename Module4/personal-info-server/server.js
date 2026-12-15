@@ -16,6 +16,6 @@ const server = http.createServer((req, res) => {
   `);
 });
 
-server.listen(4080, () => {
-  console.log("Personal Info Server running at http://localhost:4080");
+server.listen(4000, () => {
+  console.log("Personal Info Server running at http://localhost:4000");
 });
